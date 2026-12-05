@@ -1,0 +1,9 @@
+{
+  "name": "MET AI",
+  "short_name": "MET AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Herkes için Türkçe yapay zekâ asistanı"
+}
